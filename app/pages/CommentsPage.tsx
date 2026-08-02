@@ -16,7 +16,7 @@ const CommentsPage = () => {
         <div>
             {
                 comments.map((comment) => (
-                    <div key={comment.id}>
+                    <div className={'comment'} key={comment.id}>
                         <p>postId:{comment.postId}</p>
                         <p>id:{comment.id}</p>
                         <p>name:{comment.name}</p>
