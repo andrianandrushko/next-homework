@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import CommentsPage from "@/app/pages/CommentsPage";
 import CommentPage from "@/app/pages/CommentPage";
 
 type Props = {
@@ -21,3 +20,4 @@ const Page = async ({params}:Props) => {
         </div>
     )
 }
+export default Page;
