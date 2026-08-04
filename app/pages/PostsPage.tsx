@@ -1,7 +1,7 @@
 'use client';
 import React, {useEffect, useState} from 'react';
-import {IPosts} from "@/app/components/models/IPosts";
-import {getPosts} from "@/app/components/services/api.service";
+import {IPosts} from "@/app/models/IPosts";
+import {getPosts} from "@/app/services/api.service";
 
 const PostsPage = () => {
     const [posts, setPosts] = useState<IPosts[]>([]);

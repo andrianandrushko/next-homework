@@ -1,6 +1,6 @@
-import {IUsers} from "@/app/components/models/IUsers";
-import {IPosts} from "@/app/components/models/IPosts";
-import {IComments} from "@/app/components/models/IComments";
+import {IUsers} from "@/app/models/IUsers";
+import {IPosts} from "@/app/models/IPosts";
+import {IComments} from "@/app/models/IComments";
 
 
 const baseUsersUrl = 'https://jsonplaceholder.typicode.com/users'

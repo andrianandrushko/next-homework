@@ -1,7 +1,7 @@
 'use client';
 import React, {useEffect, useState} from 'react';
-import {IUsers} from "@/app/components/models/IUsers";
-import {getUsers} from "@/app/components/services/api.service";
+import {IUsers} from "@/app/models/IUsers";
+import {getUsers} from "@/app/services/api.service";
 
 const UsersPage = () => {
     const [users, setUsers] = useState<IUsers[]>([]);

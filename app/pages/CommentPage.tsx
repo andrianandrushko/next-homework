@@ -1,8 +1,8 @@
 'use client'
 import React, {useEffect, useState} from 'react';
 import {useParams} from "next/navigation";
-import {IComments} from "@/app/components/models/IComments";
-import {getComment} from "@/app/components/services/api.service";
+import {IComments} from "@/app/models/IComments";
+import {getComment} from "@/app/services/api.service";
 
 const CommentPage = () => {
     const {id} = useParams();

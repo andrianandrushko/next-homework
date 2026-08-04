@@ -2,8 +2,8 @@
 import React, {useEffect,  useState} from 'react';
 import {useParams} from "next/navigation";
 
-import {getPost} from "@/app/components/services/api.service";
-import {IPosts} from "@/app/components/models/IPosts";
+import {getPost} from "@/app/services/api.service";
+import {IPosts} from "@/app/models/IPosts";
 
 
 const PostPage = () => {

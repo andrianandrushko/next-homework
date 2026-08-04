@@ -1,7 +1,7 @@
 'use client';
 import React, {useEffect, useState} from 'react';
-import {IUsers} from "@/app/components/models/IUsers";
-import {getUser} from "@/app/components/services/api.service";
+import {IUsers} from "@/app/models/IUsers";
+import {getUser} from "@/app/services/api.service";
 import {useParams} from "next/navigation";
 
 const UserPage = () => {

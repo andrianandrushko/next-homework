@@ -1,7 +1,7 @@
 'use client';
 import React, {useEffect, useState} from 'react';
-import {IComments} from "@/app/components/models/IComments";
-import {getComments} from "@/app/components/services/api.service";
+import {IComments} from "@/app/models/IComments";
+import {getComments} from "@/app/services/api.service";
 
 const CommentsPage = () => {
     const [comments, setComments] = useState<IComments[]>([]);
