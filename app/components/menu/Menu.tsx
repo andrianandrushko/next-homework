@@ -23,6 +23,9 @@ const Menu = () => {
             <li>
                 <Link href={`/post/${id}`}>Post</Link>
             </li>
+            <li>
+                <Link href={`/comment/${id}`}>comment</Link>
+            </li>
         </ul>
     );
 };
