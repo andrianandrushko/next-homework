@@ -1,48 +1,7 @@
 @import "tailwindcss";
 
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: white;
-  color: black;
-  font-family: Arial, Helvetica, sans-serif;
-}
-.user{
-  font-family: Times, Times New Roman, serif;
-  font-size: 20px;
-  margin-top: 30px;
-}
-.post{
-  font-family: Times, Times New Roman, serif;
-  font-size: 20px;
-  margin-top: 30px;
-}
-.comment{
-  font-family: Times, Times New Roman, serif;
-  font-size: 20px;
-  margin-top: 30px;
-}
-.user{
-  margin-top: 20px;
-}
-.post{
-  margin-top: 20px;
+.cars{
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
 }
