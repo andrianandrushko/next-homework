@@ -14,7 +14,7 @@ const FormPage = () => {
       try {
             const response = await createCar(data);
             if (response) {
-                console.log('Car created successfully');
+                console.log('Car created successfully', response);
             }
       } catch (error) {
             console.error('Error creating car:', error);
