@@ -6,7 +6,7 @@ export const metadata:Metadata = {
 type Props = {
     children: React.ReactNode;
 }
-const FormLayout = ({children}:Props) => {
+export const FormLayout = ({children}:Props) => {
     return (
         <div>
             {children}
