@@ -5,3 +5,36 @@
   gap: 5px;
   margin-bottom: 20px;
 }
+.label-id,
+.label-brand,
+.label-price,
+.label-year{
+  display: flex;
+  margin-left: 10px;
+  margin-top: 20px;
+}
+.brand,
+.price,
+.year,
+.id{
+  font-size: 20px;
+  font-family: "Leelawadee UI Semilight", sans-serif;
+  color: black;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+.submit{
+  width: 2%;
+  margin-top: 20px;
+  margin-left: 15px;
+  border: 1px solid black;
+  color: white;
+  border-radius: 5px;
+  background-color: black;
+}
+.id{
+  color: black;
+  border: 1px solid black;
+  border-radius: 5px;
+  margin-left: 25px;
+}
