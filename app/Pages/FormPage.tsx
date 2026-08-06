@@ -26,6 +26,7 @@ const FormPage = () => {
                 <label className={'label-id'}>
                     Id:
                     <input className={'id'} type='number' {...register('id')}/>
+                    {errors.id && <p>{errors.id.message}</p>}
                 </label>
                 <label className={'label-brand'}>
                     Brand:
