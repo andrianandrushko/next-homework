@@ -30,20 +30,20 @@ const FormPage = () => {
     return (
         <div>
             <form onSubmit={handleSubmit(onSubmit)}>
-                <label>
+                <label className={'label-brand'}>
                     Brand:
-                <input {...register("brand")}  />
-                    {errors.brand && <p>errors.brand.message</p>}
+                <input className={'brand'} {...register("brand")}  />
+                    {errors.brand && <div>{errors.brand.message}</div>}
                 </label>
-                <label>
+                <label className={'label-price'}>
                     Price:
-                    <input type='number' {...register("price")} />
-                    {errors.price && <p>errors.price.message</p>}
+                    <input className={'price'} type='number' {...register("price")} />
+                    {errors.price && <div>{errors.price.message}</div>}
                 </label>
-                <label>
+                <label className={'label-year'}>
                     Year:
-                    <input type='number' {...register("year")} />
-                    {errors.year && <p>errors.year.message</p>}
+                    <input className={'year'} type='number' {...register("year")} />
+                    {errors.year && <div>{errors.year.message}</div>}
                 </label>
                 <button type={'submit'}>Submit</button>
             </form>
