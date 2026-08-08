@@ -1,4 +1,4 @@
-import {z} from "zod";
+    import {z} from "zod";
 
 export const formSchema = z.object({
     id: z.coerce.number().min(1, 'min 1').max(3, 'max 3'),
