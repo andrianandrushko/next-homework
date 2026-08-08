@@ -45,7 +45,7 @@ const FormPage = () => {
                     <input className={'year'} type='number' {...register("year")} />
                     {errors.year && <div>{errors.year.message}</div>}
                 </label>
-                <button type={'submit'}>Submit</button>
+                <button className={'submit'} type={'submit'}>Submit</button>
             </form>
         </div>
     );
