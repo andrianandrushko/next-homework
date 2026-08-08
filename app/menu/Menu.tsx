@@ -1,10 +1,15 @@
+import Link from "next/link";
 import React from 'react';
 
 const Menu = () => {
     return (
         <div>
             <ul>
-                <li href={'/home'}>Home</li>
+                <li><Link href={'/home'}>Home</Link></li>
+
+                <li><Link href={'/cars'}>Cars</Link></li>
+
+                <li><Link href={'/form'}>Form</Link></li>
             </ul>
         </div>
     );

@@ -1,6 +1,6 @@
 import Joi from "joi";
 
-const FormValidator = Joi.object({
+export const FormValidator = Joi.object({
     brand: Joi.string().required().min(3).messages({
         'string.pattern.base': 'Brand must be at least 3 characters',
     }),
